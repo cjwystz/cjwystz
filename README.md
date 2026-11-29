@@ -1,8 +1,19 @@
-### 👋 Welcome！我是陈嘉伟
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/profile-refined/header-compact.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-refined/header.png">
+    <source media="(max-width: 600px)" srcset="assets/profile-refined/header-compact-flow.png">
+    <img src="assets/profile-refined/header-flow.png" alt="陈嘉伟 · AI Infrastructure。分布式预训练、国产加速器、Infra-Bench。右上是熟睡的橘白小猫。" width="100%">
+  </picture>
+</p>
 
-<img align="right" src="assets/sleepy-cat.jpg" alt="熟睡的橘白小猫" width="200" />
+<p align="center">
+  <a href="#project-infra-bench"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-refined/card-infra-bench-dark.png"><img src="assets/profile-refined/card-infra-bench.png" width="240" alt="Infra-Bench · 国产 GPU / NPU 训推性能评测，欢迎联系体验"></picture></a>
+  <a href="#project-supertrain"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-refined/card-supertrain-dark.png"><img src="assets/profile-refined/card-supertrain.png" width="240" alt="SuperTrain · 昇腾 A3 SuperPod 预训练，160 张 910C，整步 MFU 超过 32%"></picture></a>
+  <a href="#project-flagos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-refined/card-flagos-dark.png"><img src="assets/profile-refined/card-flagos.png" width="240" alt="FlagOS · 沐曦 C550 预训练，MFU 相对同模型 H100 基线，27B 超过 92%，35B-A3B 约 80%"></picture></a>
+</p>
 
-> **AI Infra / 大模型分布式训练系统 / 显存与负载调度优化 / 国产Infra-bench **
+> **AI Infra / 大模型分布式训练系统 / 显存与负载调度优化 / 国产Infra-bench**
 > 
 > 🎓 2023-2027 · 北京科技大学 · 信息安全本科 · 雅思6.5(6)  
 > 💼 清程极智 AI Infra 实习生 · FlagOS / Hugging Face PEFT 开源贡献者  
@@ -29,16 +40,16 @@
 
 ### 🚀 Selected Projects
 
-- **Infra-Bench · 国产加速器训推性能评测** · 开发中
+- <a name="project-infra-bench"></a>**Infra-Bench · 国产加速器训推性能评测** · 开发中
   - **工作内容** · 为国内外主流模型设计面向国产 GPU / NPU 的长工程infra性能优化任务。
   - **体验与反馈** · 欢迎联系我体验当前版本、试做题目或反馈建议，微信 `_cjwystz`
 
-- **SuperTrain · 昇腾超节点 MoE 预训练优化** · 清程极智
+- <a name="project-supertrain"></a>**SuperTrain · 昇腾超节点 MoE 预训练优化** · 清程极智
   - **模型** · Qwen3-100B-A22B（BF16）
   - **平台** · 昇腾 A3 SuperPod，**20 个节点、160 张 910C**
   - **结果** · 完成预训练系统，稳定训练 **200 步**，整步 **MFU 超过 32%**
 
-- **FlagOS · 沐曦 C550 预训练系统优化** · 清程极智
+- <a name="project-flagos"></a>**FlagOS · 沐曦 C550 预训练系统优化** · 清程极智
   - **工作内容** · 在沐曦 MetaX C550 上适配并优化 FlagOS 预训练系统，推进 Qwen、DeepSeek、GLM 系列的预训练优化
   - **Qwen3.5-27B** · 4节点 C550 上的 MFU 达到同模型 NVIDIA H100 基线的 **92% 以上**
   - **Qwen3.5-35B-A3B** · 8节点 C550 上的 MFU 目前达到同模型 NVIDIA H100 基线的 **约 80%**
