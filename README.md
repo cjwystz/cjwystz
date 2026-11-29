@@ -2,7 +2,7 @@
 
 <img align="right" src="assets/sleepy-cat.jpg" alt="熟睡的橘白小猫" width="200" />
 
-> **AI Infra / 大模型分布式训推系统 / 显存与负载调度优化**
+> **AI Infra / 大模型分布式训练系统 / 显存与负载调度优化 / 国产Infra-bench **
 > 
 > 🎓 2023-2027 · 北京科技大学 · 信息安全本科 · 雅思6.5(6)  
 > 💼 清程极智 AI Infra 实习生 · FlagOS / Hugging Face PEFT 开源贡献者  
