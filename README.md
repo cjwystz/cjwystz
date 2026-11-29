@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="#project-infra-bench"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-refined/card-infra-bench-dark.png"><img src="assets/profile-refined/card-infra-bench.png" width="240" alt="Infra-Bench · 国产 GPU / NPU 训推性能评测，欢迎联系体验"></picture></a>
-  <a href="#project-supertrain"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-refined/card-supertrain-dark.png"><img src="assets/profile-refined/card-supertrain.png" width="240" alt="SuperTrain · 昇腾 A3 SuperPod 预训练，160 张 910C，整步 MFU 超过 32%"></picture></a>
-  <a href="#project-flagos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-refined/card-flagos-dark.png"><img src="assets/profile-refined/card-flagos.png" width="240" alt="FlagOS · 沐曦 C550 预训练，MFU 相对同模型 H100 基线，27B 超过 92%，35B-A3B 约 80%"></picture></a>
+  <a href="#user-content-project-infra-bench"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-refined/card-infra-bench-dark.png"><img src="assets/profile-refined/card-infra-bench.png" width="240" alt="Infra-Bench · 国产 GPU / NPU 训推性能评测，欢迎联系体验"></picture></a>
+  <a href="#user-content-project-supertrain"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-refined/card-supertrain-dark.png"><img src="assets/profile-refined/card-supertrain.png" width="240" alt="SuperTrain · 昇腾 A3 SuperPod 预训练，160 张 910C，整步 MFU 超过 32%"></picture></a>
+  <a href="#user-content-project-flagos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-refined/card-flagos-dark.png"><img src="assets/profile-refined/card-flagos.png" width="240" alt="FlagOS · 沐曦 C550 预训练，MFU 相对同模型 H100 基线，27B 超过 92%，35B-A3B 约 80%"></picture></a>
 </p>
 
 > **AI Infra / 大模型分布式训练系统 / 显存与负载调度优化 / 国产Infra-bench**
