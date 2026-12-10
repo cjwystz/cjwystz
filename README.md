@@ -9,8 +9,8 @@
 
 <p align="center">
   <a href="#user-content-project-infra-bench"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-refined/card-infra-bench-dark.png"><img src="assets/profile-refined/card-infra-bench.png" width="240" alt="Infra-Bench · 国产 GPU / NPU 训推性能评测，欢迎联系体验"></picture></a>
-  <a href="#user-content-project-supertrain"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-refined/card-supertrain-dark.png"><img src="assets/profile-refined/card-supertrain.png" width="240" alt="SuperTrain · 昇腾 A3 SuperPod 预训练，160 张 910C，整步 MFU 超过 32%"></picture></a>
-  <a href="#user-content-project-flagos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-refined/card-flagos-dark.png"><img src="assets/profile-refined/card-flagos.png" width="240" alt="FlagOS · 沐曦 C550 预训练，MFU 相对同模型 H100 基线，27B 超过 92%，35B-A3B 约 80%"></picture></a>
+  <a href="#user-content-project-supertrain"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-refined/card-supertrain-dark.png"><img src="assets/profile-refined/card-supertrain.png" width="240" alt="SuperTrain · 昇腾 A3 SuperPod 预训练，20 节点 160 张 910C，整步 MFU 31.87%（峰值 32.19%）"></picture></a>
+  <a href="#user-content-project-flagos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-refined/card-flagos-dark.png"><img src="assets/profile-refined/card-flagos.png" width="240" alt="FlagOS · 沐曦 C550 预训练，MFU 相对同节点数 H100 基线：27B 达 90%+，35B-A3B 达 80%+"></picture></a>
 </p>
 
 > **AI Infra / 大模型分布式训练系统 / 显存与负载调度优化 / 国产Infra-bench**
@@ -45,14 +45,15 @@
   - **体验与反馈** · 欢迎联系我体验当前版本、试做题目或反馈建议，微信 `_cjwystz`
 
 - <a name="project-supertrain"></a>**SuperTrain · 昇腾超节点 MoE 预训练优化** · 清程极智
-  - **模型** · Qwen3-100B-A22B（BF16）
+  - **模型** · Qwen3-100.226B-a22b（BF16）
   - **平台** · 昇腾 A3 SuperPod，**20 个节点、160 张 910C**
-  - **结果** · 完成预训练系统，稳定训练 **200 步**，整步 **MFU 超过 32%**
+  - **结果** · 完成预训练系统，稳定训练 **200 步**（零 NaN / 零跳步），整步 MFU 由 **28.32%** 提升至 **31.87%**（峰值 **32.19%**）；最终并行配置 TP1 / PP20 / EP4
+  - **DeepSeek-V4（284.33B MoE）** · 64 节点 512 die，MFU 由 **25%** 提升至 **30.3%**，稳定训练 200 步并交付
 
 - <a name="project-flagos"></a>**FlagOS · 沐曦 C550 预训练系统优化** · 清程极智
   - **工作内容** · 在沐曦 MetaX C550 上适配并优化 FlagOS 预训练系统，推进 Qwen、DeepSeek、GLM 系列的预训练优化
-  - **Qwen3.5-27B** · 4节点 C550 上的 MFU 达到同模型 NVIDIA H100 基线的 **92% 以上**
-  - **Qwen3.5-35B-A3B** · 8节点 C550 上的 MFU 目前达到同模型 NVIDIA H100 基线的 **约 80%**
+  - **Qwen3.5-27B-Dense** · 4 节点 C550，训练吞吐由 **51.2** 提升至 **85.9 TFLOP/s/GPU**（MFU **26.8%**），达到同节点数 H100 MFU 的 **90%+**；200 iters 零 NaN / 零跳步
+  - **Qwen3.5-35B-A3B** · 8 节点 64 卡 C550，训练吞吐由 **19.2** 提升至 **32.2 TFLOP/s/GPU**（MFU **12%**），达到同节点数 H100 MFU 的 **80%+**；200 iters 零 NaN / 零跳步
 
 - **国产 GPU 推理优化** · FlagOS S2 赛道二队长
   - **模型** · MiniCPM5-2B
@@ -95,14 +96,16 @@
 
 - **自适应时间分段的长视频帧选择（APS）** `浙江大学 × 清华大学 × 北京科技大学`
 
-  - 🎯 **CVPR 2027** · Co-author · **Under Review** · 📎 [OpenReview](https://openreview.net/forum?id=C3ojLTTB5F)
+  - 🎯 **CVPR 2027（CCF-A）** · Co-author · **Under Review** · 📎 [OpenReview](https://openreview.net/forum?id=C3ojLTTB5F)
   - 提出免训练的 Adaptive Partitioning-Based Frame Selection（APS）框架，通过复杂度正则化拟合与动态规划，联合优化时间分段边界及局部模型；结合查询相关性与时间跨度分配帧预算。
   - 在 Video-MME、MLVU 和 LongVideoBench 上评估，验证方法在不同视觉语言模型骨干、模型规模及相似度表征下的有效性与泛化能力。
 
-- **通用大模型训练的异构建模 Packing 调度策略** `清程极智 × 北京科技大学`
+- **SPADA：面向混合注意力多模态大模型训练的形状感知打包与数据分配** `清程极智 × 北京科技大学`
 
-  - 🎯 拟投 **ICS 2027** · **Co-first Author** · 预计 2026.12 投稿
-  - 设计 Packing time-cost 模型与蛇形发牌调度策略；设计 Chunk-CE / Chunk-Linear 显存优化算子；基于以上等优化，实现端到端 **+20%** 的吞吐提升
+  - 🎯 **ACM ICS 2027（CCF-B）** · **Co-first Author** · Under Review
+  - 作者：Zan Zong, Yinxi Zhao, Jiawei Chen（共同一作）, Ziyi Feng, Haoyang Wang, Jidong Zhai
+  - 针对混合注意力多模态训练中 token 数相同的 pack 实测耗时仍相差数倍、负载不均衡沿 CP/PP/DP 放大为同步等待的问题，构建非线性成本模型预测打包序列训练耗时，并据此做重打包与数据分配。
+  - 在 **64 卡 H20** 集群上完成 Qwen3.5 混合注意力多模态模型预训练，相对基于长度的组包基线取得 **1.39×** 训练加速。
 
 - **形式化证明引导的多模态几何推理框架** `上海人工智能实验室`
 
@@ -133,7 +136,7 @@
 
 ### 🏆 Honors & Awards
 
-- 🎓 **紫玉基金特等奖学金** · 2025–2026 学年
+- 🎓 **紫云基金特等奖学金** · 2025–2026 学年
 - 🎓 **人民三等奖学金** · 2024–2025 学年
 - 🥇 全国冶金科技大赛 · **全国一等奖**
 - 🥈 ASC 国际超级计算机竞赛（ASC Student Supercomputer Challenge）· **全国二等奖**
