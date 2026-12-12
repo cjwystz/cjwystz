@@ -88,24 +88,18 @@
 
 ### 📄 Research & Publication
 
-- **基于局部定向特征探针的跨生成器图像检测（RER）** `北京科技大学 × 中山大学`
-
-  - 🎯 **Co-first Author** · 预计 2026.12 投稿
-  - 研究冻结视觉特征上的局部定向探针，通过真实特征附近的边界监督，提升对未见生成器所生成图像的检测能力。
-  - 在 GenImage 七个未见生成器子集上，同损失、同设备的三种子对照较同损失 SimLBR 的平均准确率提升 **2.95 个百分点**；完成 WildRF 外域评估、误报分析与机制消融。
-
-- **自适应时间分段的长视频帧选择（APS）** `浙江大学 × 清华大学 × 北京科技大学`
-
-  - 🎯 **CVPR 2027（CCF-A）** · Co-author · **Under Review** · 📎 [OpenReview](https://openreview.net/forum?id=C3ojLTTB5F)
-  - 提出免训练的 Adaptive Partitioning-Based Frame Selection（APS）框架，通过复杂度正则化拟合与动态规划，联合优化时间分段边界及局部模型；结合查询相关性与时间跨度分配帧预算。
-  - 在 Video-MME、MLVU 和 LongVideoBench 上评估，验证方法在不同视觉语言模型骨干、模型规模及相似度表征下的有效性与泛化能力。
-
 - **SPADA：面向混合注意力多模态大模型训练的形状感知打包与数据分配** `清程极智 × 北京科技大学`
 
   - 🎯 **ACM ICS 2027（CCF-B）** · **Co-first Author** · Under Review
   - 作者：Zan Zong, Yinxi Zhao, Jiawei Chen（共同一作）, Ziyi Feng, Haoyang Wang, Jidong Zhai
   - 针对混合注意力多模态训练中 token 数相同的 pack 实测耗时仍相差数倍、负载不均衡沿 CP/PP/DP 放大为同步等待的问题，构建非线性成本模型预测打包序列训练耗时，并据此做重打包与数据分配。
   - 在 **64 卡 H20** 集群上完成 Qwen3.5 混合注意力多模态模型预训练，相对基于长度的组包基线取得 **1.39×** 训练加速。
+
+- **自适应时间分段的长视频帧选择（APS）** `浙江大学 × 清华大学 × 北京科技大学`
+
+  - 🎯 **CVPR 2027（CCF-A）** · Co-author · **Under Review** · 📎 [OpenReview](https://openreview.net/forum?id=C3ojLTTB5F)
+  - 提出免训练的 Adaptive Partitioning-Based Frame Selection（APS）框架，通过复杂度正则化拟合与动态规划，联合优化时间分段边界及局部模型；结合查询相关性与时间跨度分配帧预算。
+  - 在 Video-MME、MLVU 和 LongVideoBench 上评估，验证方法在不同视觉语言模型骨干、模型规模及相似度表征下的有效性与泛化能力。
 
 - **形式化证明引导的多模态几何推理框架** `上海人工智能实验室`
 
