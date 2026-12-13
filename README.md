@@ -88,18 +88,17 @@
 
 ### 📄 Research & Publication
 
-- **面向 MoE 大模型在线推理的 P/D 与 A/F 联合调优**
-
-  - 🎯 **正在备稿** · **预计 2027 年 1 月投稿**
-  - 研究长短上下文、并发批量和专家负载变化时，如何联合配置 Prefill/Decode 与 Attention/FFN 的资源，并协调 KV Cache 交接和专家回传，提升满足首 token 和逐 token 时延目标的有效吞吐。
-  - 已在 **沐曦 C550** 上跑通预训练 MoE 的三节点推理原型，验证真实 KV 交接和 Attention/FFN 拆分的输出正确性，并完成固定请求和传输字节数的同轨／分轨对照。
-
 - **SPADA：面向混合注意力多模态大模型训练的形状感知打包与数据分配** `清程极智 × 北京科技大学`
 
   - 🎯 **ACM ICS 2027（CCF-B）** · **Co-first Author** · Under Review
   - 作者：Zan Zong, Yinxi Zhao, Jiawei Chen（共同一作）, Ziyi Feng, Haoyang Wang, Jidong Zhai
   - 针对混合注意力多模态训练中 token 数相同的 pack 实测耗时仍相差数倍、负载不均衡沿 CP/PP/DP 放大为同步等待的问题，构建非线性成本模型预测打包序列训练耗时，并据此做重打包与数据分配。
   - 在 **64 卡 H20** 集群上完成 Qwen3.5 混合注意力多模态模型预训练，相对基于长度的组包基线取得 **1.39×** 训练加速。
+
+- **面向 MoE 大模型在线推理的 P/D 与 A/F 联合调优**
+
+  - 🎯 **正在备稿** · **预计 2027 年 1 月投稿**
+  - 研究长短上下文、并发批量和专家负载变化时，如何联合配置 Prefill/Decode 与 Attention/FFN 的资源，并协调 KV Cache 交接和专家回传，提升满足首 token 和逐 token 时延目标的有效吞吐。
 
 - **自适应时间分段的长视频帧选择（APS）** `浙江大学 × 清华大学 × 北京科技大学`
 
